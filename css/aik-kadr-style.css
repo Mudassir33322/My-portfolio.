@@ -1,0 +1,89 @@
+/* aik-kadr-style.css
+   Simple card (kadr) component styles
+   Usage: <div class="aik-kadr">...content...</div>
+*/
+:root{
+    --aik-card-bg: #111;
+    --aik-card-contrast: #1f1f1f;
+    --aik-card-radius: 12px;
+    --aik-card-padding: 20px;
+    --aik-card-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    --aik-card-accent: var(--primary_color, #28e98c);
+    --aik-card-text: #d6d6d6;
+}
+
+.aik-kadr{
+    background: linear-gradient(180deg,var(--aik-card-contrast), rgba(255,255,255,0.02));
+    border-radius: var(--aik-card-radius);
+    padding: var(--aik-card-padding);
+    box-shadow: var(--aik-card-shadow);
+    color: var(--aik-card-text);
+    overflow: hidden;
+    transition: transform .28s ease, box-shadow .28s ease;
+    border: 1px solid rgba(255,255,255,0.03);
+}
+
+.aik-kadr:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 50px rgba(0,0,0,0.6);
+}
+
+.aik-kadr .kadr-media{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: calc(var(--aik-card-radius) - 4px);
+    display: block;
+    margin-bottom: 14px;
+}
+
+.aik-kadr .kadr-title{
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    color: #ffffff;
+}
+
+.aik-kadr .kadr-sub{
+    font-size: .95rem;
+    color: rgba(215,215,215,0.85);
+    margin-bottom: 12px;
+}
+
+.aik-kadr .kadr-text{
+    font-size: .92rem;
+    line-height: 1.5;
+    color: rgba(215,215,215,0.9);
+    margin-bottom: 14px;
+}
+
+.aik-kadr .kadr-actions{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.aik-kadr .btn-primary{
+    background: var(--aik-card-accent);
+    color: #000;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.aik-kadr .btn-outline{
+    background: transparent;
+    color: var(--aik-card-text);
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.06);
+    cursor: pointer;
+}
+
+/* responsive */
+@media (min-width: 768px){
+    .aik-kadr{ padding: 24px; }
+    .aik-kadr .kadr-media{ height: 200px; }
+}

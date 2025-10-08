@@ -1,0 +1,2 @@
+/* Root helper: load css/style.css which consolidates site CSS correctly. */
+@import url('css/style.css');
